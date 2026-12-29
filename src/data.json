@@ -1,0 +1,521 @@
+{
+  "meta": {
+    "title": "Marketing CTE 2026: Đội hình gọn, việc không gọn",
+    "fps": 30,
+    "width": 1920,
+    "height": 1080,
+    "durationInFrames": 2700,
+    "dataAsOf": "2026-12-29",
+    "note": "T11-T12 LASIK là số MTD. Tên thành viên và headcount Q2/Q3 là chỗ giữ, cần cập nhật."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "key": "opening",
+      "startFrame": 0,
+      "durationInFrames": 360
+    },
+    {
+      "id": 2,
+      "key": "alumni",
+      "startFrame": 360,
+      "durationInFrames": 360
+    },
+    {
+      "id": 3,
+      "key": "workload",
+      "startFrame": 720,
+      "durationInFrames": 900
+    },
+    {
+      "id": 4,
+      "key": "kpi",
+      "startFrame": 1620,
+      "durationInFrames": 630
+    },
+    {
+      "id": 5,
+      "key": "finale",
+      "startFrame": 2250,
+      "durationInFrames": 450
+    }
+  ],
+  "headcountByQuarter": [
+    {
+      "quarter": "Q1",
+      "count": 6,
+      "displayLabel": "6",
+      "confirmed": true
+    },
+    {
+      "quarter": "Q2",
+      "count": 5,
+      "displayLabel": "…",
+      "confirmed": false
+    },
+    {
+      "quarter": "Q3",
+      "count": 4,
+      "displayLabel": "…",
+      "confirmed": false
+    },
+    {
+      "quarter": "Q4",
+      "count": 3,
+      "displayLabel": "3",
+      "confirmed": true
+    }
+  ],
+  "remainingMembers": [
+    {
+      "id": "m1",
+      "name": "Thành viên 1",
+      "role": "",
+      "badge": "Trụ lại"
+    },
+    {
+      "id": "m2",
+      "name": "Thành viên 2",
+      "role": "",
+      "badge": "Trụ lại"
+    },
+    {
+      "id": "m3",
+      "name": "Thành viên 3",
+      "role": "",
+      "badge": "Trụ lại"
+    }
+  ],
+  "alumni": [
+    {
+      "id": "a1",
+      "name": "Alumni 1",
+      "badge": "Alumni / Rời đội"
+    },
+    {
+      "id": "a2",
+      "name": "Alumni 2",
+      "badge": "Alumni / Rời đội"
+    },
+    {
+      "id": "a3",
+      "name": "Alumni 3",
+      "badge": "Alumni / Rời đội"
+    }
+  ],
+  "kpiHighlights": [
+    {
+      "id": "lasik",
+      "hero": true,
+      "value": 113,
+      "suffix": "%",
+      "label": "KPI LASIK Digital",
+      "detail": "226 / 200 ca ghi nhận",
+      "actual": 226,
+      "target": 200
+    },
+    {
+      "id": "activities",
+      "hero": true,
+      "value": 22,
+      "suffix": "",
+      "label": "Hạng mục hoạt động",
+      "detail": "Theo danh sách cả năm",
+      "breakdown": [
+        {
+          "period": "T1–T6",
+          "value": 7
+        },
+        {
+          "period": "T7–T9",
+          "value": 7
+        },
+        {
+          "period": "T11–T12",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "csr",
+      "hero": false,
+      "value": 8,
+      "suffix": "",
+      "label": "Hạng mục CSR"
+    },
+    {
+      "id": "koc",
+      "hero": false,
+      "value": 27,
+      "suffix": "+",
+      "label": "KOC LASIK kết nối"
+    },
+    {
+      "id": "kol",
+      "hero": false,
+      "value": 2,
+      "suffix": "",
+      "label": "KOL"
+    },
+    {
+      "id": "healthtalk",
+      "hero": false,
+      "value": 2,
+      "suffix": " lần/tháng",
+      "label": "Health Talk định kỳ"
+    },
+    {
+      "id": "leads",
+      "hero": false,
+      "value": 1421,
+      "suffix": "",
+      "label": "Lead LASIK Digital"
+    }
+  ],
+  "captions": [
+    {
+      "id": "c01",
+      "scene": 1,
+      "startFrame": 30,
+      "endFrame": 180,
+      "text": "Marketing CTE 2026. Mở màn với 6 chiến binh."
+    },
+    {
+      "id": "c02",
+      "scene": 1,
+      "startFrame": 195,
+      "endFrame": 345,
+      "text": "Lịch thì dày. Ghế thì… sắp rộng."
+    },
+    {
+      "id": "c03",
+      "scene": 2,
+      "startFrame": 375,
+      "endFrame": 525,
+      "text": "Giữa năm, đội hình có biến động."
+    },
+    {
+      "id": "c04",
+      "scene": 2,
+      "startFrame": 540,
+      "endFrame": 705,
+      "text": "Vài đồng đội lên chức Alumni. Deadline thì ở lại."
+    },
+    {
+      "id": "c05",
+      "scene": 3,
+      "startFrame": 735,
+      "endFrame": 925,
+      "text": "Tháng 1–6: vừa khởi động đã 7 đầu việc."
+    },
+    {
+      "id": "c06",
+      "scene": 3,
+      "startFrame": 945,
+      "endFrame": 1125,
+      "text": "Quý 3: khai trương, CSR, Vu Lan, Trung thu… không trượt phát nào."
+    },
+    {
+      "id": "c07",
+      "scene": 3,
+      "startFrame": 1140,
+      "endFrame": 1365,
+      "text": "Tháng 11–12: 8 hạng mục. Ngủ là tính năng tùy chọn."
+    },
+    {
+      "id": "c08",
+      "scene": 3,
+      "startFrame": 1380,
+      "endFrame": 1515,
+      "text": "Chưa hết: Health Talk, KOL, KOC chạy song song."
+    },
+    {
+      "id": "c09",
+      "scene": 3,
+      "startFrame": 1530,
+      "endFrame": 1610,
+      "text": "22 hạng mục. Xong!"
+    },
+    {
+      "id": "c10",
+      "scene": 4,
+      "startFrame": 1635,
+      "endFrame": 1830,
+      "text": "Người có thể vơi, KPI thì không được vơi."
+    },
+    {
+      "id": "c11",
+      "scene": 4,
+      "startFrame": 1845,
+      "endFrame": 2055,
+      "text": "LASIK Digital: 226 / 200 ca. Đạt 113%!"
+    },
+    {
+      "id": "c12",
+      "scene": 4,
+      "startFrame": 2070,
+      "endFrame": 2235,
+      "text": "1.421 lead. Inbox chưa từng cô đơn."
+    },
+    {
+      "id": "c13",
+      "scene": 5,
+      "startFrame": 2265,
+      "endFrame": 2385,
+      "text": "Về đích với 3 người."
+    },
+    {
+      "id": "c14",
+      "scene": 5,
+      "startFrame": 2400,
+      "endFrame": 2535,
+      "text": "Cảm ơn người ở lại. Cảm ơn các Alumni đã góp sức."
+    },
+    {
+      "id": "c15",
+      "scene": 5,
+      "startFrame": 2550,
+      "endFrame": 2685,
+      "text": "2027: thêm việc hay, và thêm người thì càng hay!"
+    }
+  ],
+  "activities": [
+    {
+      "month": 1,
+      "monthLabel": "Tháng 1",
+      "count": 2,
+      "items": [
+        {
+          "no": 1,
+          "title": "Kickoff Laser Vision Center & CIS",
+          "label": "Kickoff LVC & CIS",
+          "category": "event",
+          "enterFrame": 720
+        },
+        {
+          "no": 2,
+          "title": "CSR Xuân yêu thương",
+          "label": "CSR Xuân yêu thương",
+          "category": "csr",
+          "enterFrame": 750
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "monthLabel": "Tháng 2",
+      "count": 2,
+      "items": [
+        {
+          "no": 3,
+          "title": "Khai trương Khu Điều trị Công nghệ Cao",
+          "label": "Khai trương Khu Công nghệ Cao",
+          "category": "opening",
+          "enterFrame": 780
+        },
+        {
+          "no": 4,
+          "title": "CSR tại VNG",
+          "label": "CSR VNG",
+          "category": "csr",
+          "enterFrame": 810
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "monthLabel": "Tháng 5",
+      "count": 1,
+      "items": [
+        {
+          "no": 5,
+          "title": "Town Hall Quý 1",
+          "label": "Town Hall Q1",
+          "category": "internal",
+          "enterFrame": 840
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "monthLabel": "Tháng 6",
+      "count": 2,
+      "items": [
+        {
+          "no": 6,
+          "title": "Kick-off Elite Vision 2026",
+          "label": "Elite Vision 2026",
+          "category": "event",
+          "enterFrame": 870
+        },
+        {
+          "no": 7,
+          "title": "CSR tại Làng trẻ em SOS Quận 7",
+          "label": "CSR Làng SOS Q7",
+          "category": "csr",
+          "enterFrame": 900
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "monthLabel": "Tháng 7",
+      "count": 3,
+      "items": [
+        {
+          "no": 8,
+          "title": "Khai trương Trung tâm Kiểm soát cận thị, 120 Nguyễn Thị Thập",
+          "label": "Khai trương TT Kiểm soát cận thị",
+          "category": "opening",
+          "enterFrame": 930
+        },
+        {
+          "no": 9,
+          "title": "CSR KPMG",
+          "label": "CSR KPMG",
+          "category": "csr",
+          "enterFrame": 960
+        },
+        {
+          "no": 10,
+          "title": "Khám sức khỏe toàn dân GSR",
+          "label": "Khám sức khỏe GSR",
+          "category": "community",
+          "enterFrame": 990
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "monthLabel": "Tháng 8",
+      "count": 3,
+      "items": [
+        {
+          "no": 11,
+          "title": "CSR AsWhite",
+          "label": "CSR AsWhite",
+          "category": "csr",
+          "enterFrame": 1020
+        },
+        {
+          "no": 12,
+          "title": "CSR Kim Oanh Group",
+          "label": "CSR Kim Oanh",
+          "category": "csr",
+          "enterFrame": 1050
+        },
+        {
+          "no": 13,
+          "title": "Chương trình Vu Lan Báo Hiếu",
+          "label": "Vu Lan Báo Hiếu",
+          "category": "community",
+          "enterFrame": 1080
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "monthLabel": "Tháng 9",
+      "count": 1,
+      "items": [
+        {
+          "no": 14,
+          "title": "Hoạt động Trung thu",
+          "label": "Trung thu",
+          "category": "community",
+          "enterFrame": 1110
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "monthLabel": "Tháng 11",
+      "count": 5,
+      "items": [
+        {
+          "no": 15,
+          "title": "Kỷ niệm 25 năm thành lập Bệnh viện Chuyên khoa Mắt Cao Thắng “25 năm vững chuẩn - tiên phong kỷ nguyên không dao”",
+          "label": "25 năm vững chuẩn",
+          "category": "event",
+          "enterFrame": 1140
+        },
+        {
+          "no": 16,
+          "title": "Hội thảo Cải tiến liên tục 2026",
+          "label": "Hội thảo Cải tiến liên tục",
+          "category": "event",
+          "enterFrame": 1170
+        },
+        {
+          "no": 17,
+          "title": "Chuỗi CSR “Để mắt thấy - để lòng thấy” tại các viện dưỡng lão",
+          "label": "CSR Để mắt thấy - để lòng thấy",
+          "category": "csr",
+          "enterFrame": 1200
+        },
+        {
+          "no": 18,
+          "title": "Chương trình nội bộ “TÔI LÀ MỘT PHẦN CỦA 25 NĂM VỮNG CHUẨN!”",
+          "label": "Tôi là một phần của 25 năm",
+          "category": "internal",
+          "enterFrame": 1230
+        },
+        {
+          "no": 19,
+          "title": "Chương trình tri ân người dẫn lối nhân ngày 20/11",
+          "label": "Tri ân 20/11",
+          "category": "internal",
+          "enterFrame": 1260
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "monthLabel": "Tháng 12",
+      "count": 3,
+      "items": [
+        {
+          "no": 20,
+          "title": "CSR tại Realtek",
+          "label": "CSR Realtek",
+          "category": "csr",
+          "enterFrame": 1290
+        },
+        {
+          "no": 21,
+          "title": "Town Hall Quý 3",
+          "label": "Town Hall Q3",
+          "category": "internal",
+          "enterFrame": 1320
+        },
+        {
+          "no": 22,
+          "title": "WOW Service – Vòng quay may mắn Giáng sinh",
+          "label": "Vòng quay Giáng sinh",
+          "category": "service",
+          "enterFrame": 1350
+        }
+      ]
+    }
+  ],
+  "alwaysOn": [
+    {
+      "id": "healthtalk",
+      "label": "Health Talk định kỳ",
+      "detail": "2 lần/tháng, xuyên suốt năm",
+      "enterFrame": 1380
+    },
+    {
+      "id": "kol",
+      "label": "2 KOL",
+      "detail": "Lâm Anh, Hoa hậu Nguyễn Hoàng Phương Linh",
+      "enterFrame": 1425
+    },
+    {
+      "id": "koc",
+      "label": "27+ KOC",
+      "detail": "Review dịch vụ LASIK",
+      "enterFrame": 1470
+    }
+  ]
+}
